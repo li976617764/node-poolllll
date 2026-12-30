@@ -1,294 +1,276 @@
-# auto-generated 2026-12-29 10:58 UTC
-# available 40 nodes after cleaning
+# auto-generated 2026-12-30 10:45 UTC
+# available 36 nodes after cleaning
 # groups: AUTO (url-test) / NODE (select)
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: ??- 124 714M 19ms
+- name: ??-US-158.173.4.209 1159M 34ms
   type: ss
-  server: 38.128.66.32
+  server: 158.173.4.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 132 644M 18ms
+- name: ??- 086 1117M 48ms
   type: ss
-  server: 216.106.178.238
+  server: 95.215.201.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 096 619M 20ms
-  type: ss
-  server: 38.83.113.86
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 355 567M 20ms
-  type: ss
-  server: 38.83.113.51
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 029 560M 18ms
-  type: ss
-  server: 216.106.178.235
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 178 557M 19ms
-  type: ss
-  server: 38.128.66.21
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 334 552M 23ms
+- name: ??- 278 1086M 49ms
   type: vmess
-  network: tcp
-  server: 38.114.121.145
-  port: 1270
+  server: 45.43.192.51
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
-- name: ??- 045 550M 20ms
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: ??- 020 1052M 38ms
   type: ss
-  server: 38.114.121.152
+  server: 45.43.206.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 274 542M 19ms
+- name: ??- 222 1035M 38ms
   type: ss
-  server: 216.106.178.224
+  server: 45.43.206.126
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 287 540M 18ms
+- name: ??-US-158.173.4.9-0 1029M 35ms
   type: ss
-  server: 67.220.73.147
+  server: 158.173.4.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??-@vmessprotocol 524M 19ms
+- name: ??- 099 970M 40ms
   type: ss
-  server: 216.106.178.211
+  server: 45.43.206.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 064 519M 21ms
+- name: ??- 290 932M 50ms
+  type: vmess
+  server: 158.173.4.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: ??- 209 931M 39ms
   type: ss
-  server: 67.220.73.139
+  server: 45.43.206.162
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 305 511M 21ms
+- name: ??- 010 899M 40ms
   type: ss
-  server: 38.64.138.108
+  server: 45.43.206.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 337 503M 23ms
+- name: ??- 351 870M 42ms
   type: ss
-  server: 216.152.155.210
+  server: 107.151.182.253
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: ??- 038 817M 46ms
+  type: ss
+  server: 45.43.206.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 340 499M 26ms
+- name: ??-[www.v2nodes.com 712M 26ms
+  network: ws
+  port: 52709
+  server: 129.146.20.52
+  tls: false
+  type: vless
+  uuid: 53f28446-c866-4e3a-ba8e-be9e888d90a8
+  ws-opts:
+    headers:
+      Host: 129.146.20.52
+    path: /
+- name: ??-US-173.244.56.6- 668M 38ms
   type: ss
-  server: 38.64.138.119
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: ??-US-185.122.130.9 658M 78ms
+  type: ss
+  server: 185.122.130.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 105 496M 18ms
+- name: ??- 006 655M 75ms
   type: ss
-  server: 38.128.66.98
+  server: 45.86.49.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 349 487M 23ms
+- name: ??- 024 618M 78ms
   type: ss
-  server: 162.251.61.52
+  server: 185.204.92.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 067 486M 22ms
+- name: ??- 005 604M 78ms
   type: ss
-  server: 38.128.66.19
+  server: 31.59.70.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 057 478M 20ms
+- name: ??- 207 586M 40ms
   type: ss
-  server: 38.64.138.67
+  server: 79.110.54.250
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: ??- 002 580M 34ms
+  type: ss
+  server: 79.110.53.2
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 050 476M 19ms
+- name: ??- 034 579M 34ms
   type: ss
-  server: 216.106.178.233
+  server: 45.89.173.210
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- @prrofile_purple 476M 24ms
+- name: ??- 072 544M 35ms
   type: ss
-  server: 38.114.121.182
+  server: 79.110.53.234
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 173 467M 19ms
+- name: ??- 021 532M 35ms
   type: ss
-  server: 216.152.155.195
+  server: 45.89.173.234
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 086 460M 18ms
+- name: ??- 012 501M 45ms
   type: ss
-  server: 216.152.155.211
+  server: 45.89.173.226
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 168 460M 21ms
+- name: ??- 017 487M 80ms
   type: ss
-  server: 38.128.66.157
+  server: 169.150.221.193
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??-United States 441M 20ms
+- name: ??- 036 457M 35ms
   type: ss
-  server: 216.106.178.234
+  server: 82.102.31.194
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 352 427M 23ms
+- name: ??- 013 438M 73ms
   type: ss
-  server: 38.128.66.190
+  server: 172.252.128.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 073 426M 20ms
+- name: ??- 009 370M 76ms
   type: ss
-  server: 38.83.113.52
+  server: 167.88.61.58
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 228 406M 20ms
+- name: ??- 262 183M 52ms
+  type: vmess
+  server: 185.242.5.218
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: ??- 049 175M 73ms
   type: ss
-  server: 162.251.60.67
+  server: 172.252.128.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 223 389M 21ms
+- name: ??- 261 138M 76ms
   type: ss
-  server: 38.64.138.25
+  server: 172.252.128.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 203 372M 24ms
+- name: ??- 130 123M 76ms
   type: ss
-  server: 162.251.61.109
+  server: 167.88.61.163
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 333 365M 25ms
+- name: ??- 042 116M 55ms
   type: ss
-  server: 162.251.61.222
+  server: 67.220.70.102
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 038 363M 22ms
+- name: ??- 294 115M 75ms
   type: ss
-  server: 38.64.138.84
+  server: 167.88.61.44
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: ??- 085 357M 24ms
-  type: ss
-  server: 38.64.138.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 239 333M 18ms
-  type: ss
-  server: 216.152.155.240
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 181 315M 24ms
-  type: ss
-  server: 38.128.66.176
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 190 287M 20ms
-  type: ss
-  server: 162.251.60.26
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 187 234M 19ms
-  type: ss
-  server: 216.152.155.200
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 049 174M 18ms
-  type: ss
-  server: 216.106.178.169
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 182 169M 21ms
-  type: ss
-  server: 216.106.178.230
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: ??- 170 160M 23ms
-  type: ss
-  server: 38.64.138.253
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+- name: ??- 121 49M 25ms
+  type: hysteria2
+  server: 129.153.202.120
+  port: 443
+  password: 7afc60e328294e377a62701d4678e4d0
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: ??- 301 0M 50ms
+  type: hysteria2
+  server: 179.254.94.184
+  port: 8443
+  password: 0b396097d052915ef304b40d2bda6a2d
+  sni: www.bing.com
+  skip-cert-verify: true
 - type: wireguard
   server: 162.159.192.9
   port: 2408
@@ -310,46 +292,42 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
-  - ??- 124 714M 19ms
-  - ??- 132 644M 18ms
-  - ??- 096 619M 20ms
-  - ??- 355 567M 20ms
-  - ??- 029 560M 18ms
-  - ??- 178 557M 19ms
-  - ??- 334 552M 23ms
-  - ??- 045 550M 20ms
-  - ??- 274 542M 19ms
-  - ??- 287 540M 18ms
-  - ??-@vmessprotocol 524M 19ms
-  - ??- 064 519M 21ms
-  - ??- 305 511M 21ms
-  - ??- 337 503M 23ms
-  - ??- 340 499M 26ms
-  - ??- 105 496M 18ms
-  - ??- 349 487M 23ms
-  - ??- 067 486M 22ms
-  - ??- 057 478M 20ms
-  - ??- 050 476M 19ms
-  - ??- @prrofile_purple 476M 24ms
-  - ??- 173 467M 19ms
-  - ??- 086 460M 18ms
-  - ??- 168 460M 21ms
-  - ??-United States 441M 20ms
-  - ??- 352 427M 23ms
-  - ??- 073 426M 20ms
-  - ??- 228 406M 20ms
-  - ??- 223 389M 21ms
-  - ??- 203 372M 24ms
-  - ??- 333 365M 25ms
-  - ??- 038 363M 22ms
-  - ??- 085 357M 24ms
-  - ??- 239 333M 18ms
-  - ??- 181 315M 24ms
-  - ??- 190 287M 20ms
-  - ??- 187 234M 19ms
-  - ??- 049 174M 18ms
-  - ??- 182 169M 21ms
-  - ??- 170 160M 23ms
+  - ??-US-158.173.4.209 1159M 34ms
+  - ??- 086 1117M 48ms
+  - ??- 278 1086M 49ms
+  - ??- 020 1052M 38ms
+  - ??- 222 1035M 38ms
+  - ??-US-158.173.4.9-0 1029M 35ms
+  - ??- 099 970M 40ms
+  - ??- 290 932M 50ms
+  - ??- 209 931M 39ms
+  - ??- 010 899M 40ms
+  - ??- 351 870M 42ms
+  - ??- 038 817M 46ms
+  - ??-[www.v2nodes.com 712M 26ms
+  - ??-US-173.244.56.6- 668M 38ms
+  - ??-US-185.122.130.9 658M 78ms
+  - ??- 006 655M 75ms
+  - ??- 024 618M 78ms
+  - ??- 005 604M 78ms
+  - ??- 207 586M 40ms
+  - ??- 002 580M 34ms
+  - ??- 034 579M 34ms
+  - ??- 072 544M 35ms
+  - ??- 021 532M 35ms
+  - ??- 012 501M 45ms
+  - ??- 017 487M 80ms
+  - ??- 036 457M 35ms
+  - ??- 013 438M 73ms
+  - ??- 009 370M 76ms
+  - ??- 262 183M 52ms
+  - ??- 049 175M 73ms
+  - ??- 261 138M 76ms
+  - ??- 130 123M 76ms
+  - ??- 042 116M 55ms
+  - ??- 294 115M 75ms
+  - ??- 121 49M 25ms
+  - ??- 301 0M 50ms
   - WARP-CF
 rules:
 - GEOIP,CN,DIRECT
